@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Confirmar borrado</title></head>
+<body>
+<h1>Confirmar borrado</h1>
+<p>¿Eliminar la tarea "{{ object.titulo }}"?</p>
+<form method="post">{% csrf_token %}
+    <button type="submit">Sí, borrar</button>
+    <a href="{{ object.get_absolute_url }}">No, volver</a>
+</form>
+</body>
+</html>
